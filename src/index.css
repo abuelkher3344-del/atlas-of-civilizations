@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #FAF6EE;
+  --bg-surface: #FFFFFF;
+  --bg-surface-alt: #F4EDE0;
+  --bg-sidebar: #F6F0E4;
+  --border-gold: #C89D3C;
+  --border-subtle: #E5D9C3;
+  --text-primary: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #64748B;
+  --accent-emerald: #065F46;
+  --accent-emerald-soft: #ECFDF5;
+  --accent-lapis: #1E3A8A;
+  --accent-lapis-soft: #EFF6FF;
+  --accent-gold: #B45309;
+  --accent-gold-soft: #FEF3C7;
+  --highlight-tts: #FEF3C7;
+  --highlight-tts-border: #C89D3C;
+}
+
+[data-theme="sepia"] {
+  --bg-page: #F2E7D1;
+  --bg-surface: #FAF2E1;
+  --bg-surface-alt: #EADBC0;
+  --bg-sidebar: #EFE2C8;
+  --border-gold: #B58931;
+  --border-subtle: #D8C4A0;
+  --text-primary: #2B1F12;
+  --text-secondary: #4A3722;
+  --text-muted: #785E3E;
+  --accent-emerald: #0B5D44;
+  --accent-emerald-soft: #E2EFE8;
+  --accent-lapis: #1D377A;
+  --accent-lapis-soft: #E3EAF5;
+  --accent-gold: #9A4809;
+  --accent-gold-soft: #F5E0B5;
+  --highlight-tts: #F3DCAA;
+  --highlight-tts-border: #A87620;
+}
+
+[data-theme="night"] {
+  --bg-page: #0B131E;
+  --bg-surface: #132030;
+  --bg-surface-alt: #1A2B40;
+  --bg-sidebar: #0F1A28;
+  --border-gold: #9A7A32;
+  --border-subtle: #23364E;
+  --text-primary: #E8EEF5;
+  --text-secondary: #B9C8DA;
+  --text-muted: #8297B0;
+  --accent-emerald: #10B981;
+  --accent-emerald-soft: #0F2E28;
+  --accent-lapis: #60A5FA;
+  --accent-lapis-soft: #152A47;
+  --accent-gold: #D9A441;
+  --accent-gold-soft: #2E2414;
+  --highlight-tts: #262E3D;
+  --highlight-tts-border: #D9A441;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100dvh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: 'Cairo', 'Tajawal', system-ui, -apple-system, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.font-reading {
+  font-family: 'Amiri', Georgia, serif;
+}
+
+.font-ui {
+  font-family: 'Cairo', 'Tajawal', system-ui, sans-serif;
+}
+
+/* Smooth lightweight scrollbars - 60fps friendly, no blur */
+.custom-scroll {
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 9999px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--border-gold);
+}
+
+/* Lightweight GPU-accelerated transitions only */
+.atlas-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  transition: border-color 150ms ease, transform 150ms ease;
+}
+
+.atlas-card:hover {
+  border-color: var(--border-gold);
+}
+
+.atlas-gold-border {
+  border-color: var(--border-gold);
+}
+
+/* Safe area padding for mobile TWA / notch devices */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}

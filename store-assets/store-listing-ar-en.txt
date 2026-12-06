@@ -1,0 +1,73 @@
+=================================================================
+بيانات متجر Google Play (ASO) — أطلس الحضارات الكبرى
+=================================================================
+
+[العربية - Arabic (ar)]
+----------------------
+اسم التطبيق (App Name - max 30 chars):
+أطلس الحضارات الكبرى
+
+الوصف المختصر (Short Description - max 80 chars):
+موسوعة تاريخية مقروءة ومسموعة أوفلاين للحضارات القديمة والدول الإسلامية الكبرى.
+
+الوصف الكامل (Full Description):
+اكتشف التاريخ البشري بترتيبه الزمني الدقيق في موسوعة واحدة أنيقة، سريعة، مقروءة ومسموعة وتعمل بدون إنترنت!
+
+يأخذك تطبيق «أطلس الحضارات الكبرى — Atlas of Ancient Civilizations» في رحلة معرفية ممتعة وموثّقة تمتد لأكثر من 5000 عام، عبر 9 حقب وحضارات كبرى و36 فصلاً منظماً وموثّقاً بالمصادر التاريخية المعتبرة:
+
+1. حضارات بلاد الرافدين القديمة (السومريون، الأكديون، البابليون، الآشوريون).
+2. حضارات الشرق الأدنى القديم والبحر المتوسط (الفينيقيون، الحيثيون، الفرس الأخمينيون).
+3. الهكسوس وحرب التحرير المصرية، والحضارة اليونانية والرومانية، والإمبراطورية البيزنطية.
+4. الدولة الأموية (النشأة، الفتوحات، تعريب الدواوين، العمارة، والنهاية).
+5. الدولة العباسية (العصور العباسية، بيت الحكمة، النهضة العلمية، وسقوط بغداد).
+6. الدولة الفاطمية (النشأة في المغرب، تأسيس القاهرة والأزهر، العمارة، والنهاية).
+7. الدولة السلجوقية (النشأة، ألب أرسلان وملاذكرد، المدارس النظامية، وسلاجقة الروم).
+8. المغول والتتار (جنكيز خان، الاجتياحات الكبرى، وإسلام الدول المغولية).
+9. دولة المماليك (المماليك البحرية والبرجية، عين جالوت، العمارة، والنهاية).
+
+أبرز مميزات التطبيق:
+• فهرس هرمي تفاعلي كامل وخط زمني يوضح التسلسل والتزامن بين الحضارات.
+• بحث شامل وفوري في أسماء الدول والشخصيات والأحداث والتواريخ والمراجع.
+• قارئ صوتي عربي متزامن (Follow-Along TTS) مع تظليل الفقرة المقروءة والتحكم في السرعة (0.75x – 1.75x) ومؤقت النوم.
+• حفظ أوفلاين ذكي عبر IndexedDB للقراءة الفورية بدون إنترنت.
+• 3 أوضاع مريحة للعين: الوضع التراثي المشرق، وضع ورق البردي (Sepia)، والوضع الليلي الهادئ.
+• خط عربي أصيل (Amiri و Cairo) مع تحكم فوري في حجم الخط وتباعد الأسطر.
+• حفظ تلقائي لآخر موضع قراءة، ومشاركة أي فقرة كبطاقة صورة أنيقة.
+
+الكلمات المفتاحية (ASO Keywords):
+تاريخ، حضارات قديمة، موسوعة تاريخية، بلاد الرافدين، الهكسوس، بيزنطة، الدولة الأموية، الدولة العباسية، الدولة الفاطمية، السلاجقة، المغول، المماليك، كتب تاريخ مسموعة، تاريخ أوفلاين، أطلس الحضارات
+
+-----------------------------------------------------------------
+
+[English (en-US)]
+-----------------
+App Name (max 30 chars):
+Atlas of Ancient Civilizations
+
+Short Description (max 80 chars):
+Offline Arabic audio & reading historical encyclopedia from Sumer to Mamluks.
+
+Full Description:
+Explore over 5,000 years of world and Islamic history in strict chronological order with "Atlas of Ancient Civilizations" — a fast, serene, offline-ready reading and audio encyclopedia.
+
+Covering 9 major eras and 36 richly documented chapters:
+1. Ancient Mesopotamia (Sumer, Akkad, Babylon, Assyria)
+2. Ancient Near East & Mediterranean (Phoenicians, Hittites, Achaemenid Persia)
+3. Hyksos, Classical Greece & Rome, and the Byzantine Empire
+4. Umayyad Caliphate
+5. Abbasid Caliphate & the House of Wisdom
+6. Fatimid Caliphate & Cairo
+7. Seljuk Empire & Sultanate of Rum
+8. Mongol Empire & Khanates
+9. Mamluk Sultanate
+
+Key Features:
+• Hierarchical interactive index & chronological timeline with era overlaps.
+• Instant categorized search across civilizations, figures, battles, dates, and sources.
+• Synchronized Follow-Along Arabic audio reader (TTS) with speed control (0.75x–1.75x) and sleep timer.
+• Smart IndexedDB offline caching for zero-internet reading.
+• 3 eye-friendly themes (Heritage, Sepia Parchment, Calm Night) & customizable Amiri Arabic typography.
+• Automatic reading progress saving and shareable quote-card PNG export.
+
+Contact: abuelkher3344@gmail.com
+Privacy Policy: https://abuelkher3344-del.github.io/atlas-of-civilizations/privacy.html
