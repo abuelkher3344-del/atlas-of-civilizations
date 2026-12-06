@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.abuelkher3344_del.atlasofcivilizations",
+      "sha256_cert_fingerprints": [
+        "08:91:1E:EA:3B:30:3D:44:C0:9F:23:07:9D:58:05:B1:62:B6:04:94:19:F3:03:DE:8E:F0:44:D7:E6:96:09:FD"
+      ]
+    }
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "id": "/atlas-of-civilizations/",
+  "name": "أطلس الحضارات الكبرى — Atlas of Ancient Civilizations",
+  "short_name": "أطلس الحضارات",
+  "description": "موسوعة تاريخية شاملة مقروءة ومسموعة وأوفلاين للحضارات القديمة والدول الإسلامية الكبرى بالترتيب الزمني الدقيق.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/atlas-of-civilizations/",
+  "scope": "/atlas-of-civilizations/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF6EE",
+  "theme_color": "#065F46",
+  "categories": ["education", "books", "reference"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
